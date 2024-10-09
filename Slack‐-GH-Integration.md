@@ -1,0 +1,1 @@
+This is the wiki related to the integration of Slack and GitHub.
