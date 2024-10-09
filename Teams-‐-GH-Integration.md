@@ -1,4 +1,4 @@
-# Notify Teams on PR Events
+# Notify Teams on PR
 
 Este flujo de trabajo de GitHub Actions está diseñado para enviar notificaciones a Microsoft Teams sobre eventos específicos relacionados con Pull Requests (PR). Este archivo se activa en los siguientes eventos de PR: abiertos, cerrados, reabiertos y sincronizados.
 
